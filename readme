@@ -1,0 +1,55 @@
+Your full name and netid and your teammate's full name and netid.
+
+Jay Huo: jh3558 Chloe Clerc: cc9830
+
+A paragraph describing your contribution, and another paragraph
+describing your teammate's contribution. Please be thorough; we're
+looking for two substantial paragraphs, not a sentence or two. (If
+you worked alone, then you should skip this section.)
+
+Jay: I combined the two tables for regdetails because to send together as a json doc
+and changed the page rendering in reg.py to send json docs. I also
+coded the basic framework of index.html with overviews and showing 
+details in an alert box.
+
+Chloe: I made the changes to index.html from the given file. This involved 
+doing all of the bootstrap work and adding the modal functionality 
+for details. I also wrote tests for testregapi.py.
+
+
+A description of the help that you received from other people (other
+than the course instructors) while doing the assignment. Write "None"
+to indicate that you received no help from other people (other than
+the course instructors).
+
+None
+
+A description of the written sources of information (other than the
+lecture material) that you used while doing the assignment. Write
+"None" to indicate that you used no written sources of information
+(other than the lecture material).
+
+https://www.w3schools.com/bootstrap/default.asp
+
+A description of the help that you received from generative AI while
+doing the assignment. Write "None" to indicate that you received no
+help from generative AI.
+
+None
+
+An indication of how much time you spent doing the assignment.
+
+10 hours
+
+Your assessment of the assignment: Did it help you to learn? What did
+it help you to learn? Do you have any suggestions for improvement? Etc.
+
+I think it was helpful and realistic. It was cool working with bootstrap for 
+a class assignment. 
+
+(Optionally) Any information that will help us to grade your work in
+the most favorable light. In particular you must describe all known
+bugs.
+
+
+

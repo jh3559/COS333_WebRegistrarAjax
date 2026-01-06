@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/chloeclerc/333-Assignment-4-1/testregoverviews.py", line 168, in <module>
+    main()
+  File "/Users/chloeclerc/333-Assignment-4-1/testregoverviews.py", line 100, in main
+    run_test(server_url, browser_process, {'dept':'COS'})
+TypeError: run_test() missing 1 required positional argument: 'input_values'
